@@ -1,11 +1,18 @@
-
-<div align="center">
+ <div align="center">
 
 # ✈️ Travel Planner
 
-### Plan Your Trips. Discover New Places. Enjoy Every Journey.
+### Discover Places. Plan Adventures. Make Memories.
 
-<img src="https://skillicons.dev/icons?i=angular,nodejs,express,mongodb&theme=light" />
+A full-stack travel planning platform designed to make organizing trips easier, smarter, and more enjoyable.
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=angular,typescript,html,css,bootstrap,javascript,nodejs,express,mongodb&perline=5" />
+
+<br/>
+
+**MEAN Stack Development**
 
 </div>
 
@@ -13,81 +20,105 @@
 
 ## 🌍 About The Project
 
-Travel Planner is a full-stack web application built to help users organize and manage their travel experiences in one place.
+Travel Planner is a full-stack web application that helps users discover destinations, organize their travel plans, and manage their journeys through one platform.
 
-The platform provides an easy way to explore travel destinations, plan trips, create personalized itineraries, and manage bookings without having to use multiple platforms.
+The application provides users with tools to explore places, create personalized trips, organize daily itineraries, manage bookings, and share their travel experiences.
 
-Whether users are planning a short vacation or a long journey, Travel Planner helps them keep their travel details organized and accessible.
+The project is built with Angular on the frontend and Node.js with Express.js on the backend, using MongoDB to store and manage application data.
 
-## 🎯 Project Goals
+## ✨ Main Features
 
-- Make travel planning easier and more organized.
-- Help users discover interesting destinations.
-- Allow users to create personalized travel itineraries.
-- Provide a centralized platform for managing trips and bookings.
-- Improve the overall travel planning experience.
+- 🔐 **Authentication:** User registration and secure login.
+- 📧 **Email Verification:** Account verification using OTP.
+- 🔑 **Password Recovery:** Forgot and reset password functionality.
+- 🌎 **Destinations:** Explore and discover travel destinations.
+- 🗺️ **Trip Planning:** Create and manage personalized trips.
+- 📅 **Itinerary Management:** Organize daily travel activities.
+- 🎫 **Booking Management:** Manage travel bookings.
+- ⭐ **Reviews & Ratings:** Share experiences and feedback.
+- 💬 **Chat:** Communication functionality.
+- 📊 **Dashboard:** Access organized application information.
 
-## ✨ Key Features
+## 🛠️ Technologies & Tools
 
-- **User Authentication:** Secure registration and login.
-- **Email Verification:** Verify user accounts using OTP.
-- **Destination Exploration:** Browse and discover travel destinations.
-- **Trip Planning:** Create and organize personal trips.
-- **Itinerary Management:** Arrange daily activities and travel schedules.
-- **Booking Management:** Manage travel bookings.
-- **Reviews & Ratings:** Share feedback and experiences.
-- **Chat:** Communicate through the platform.
+### Frontend
 
-## ⚙️ How It Works
+<p>
+<img src="https://skillicons.dev/icons?i=angular,typescript,html,css,bootstrap,javascript" />
+</p>
 
-1. Users create an account and log in.
-2. They explore available travel destinations.
-3. They select destinations and start planning their trips.
-4. They organize activities into daily itineraries.
-5. They manage their bookings and travel information.
-6. They can share reviews and interact with other users.
+- Angular
+- TypeScript
+- HTML5
+- CSS3
+- Bootstrap
+- JavaScript
+
+### Backend
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express" />
+</p>
+
+- Node.js
+- Express.js
+- RESTful APIs
+
+### Database
+
+<p>
+<img src="https://skillicons.dev/icons?i=mongodb" />
+</p>
+
+- MongoDB
+- Mongoose
+
+### Authentication & Email Services
+
+- JSON Web Token (JWT)
+- bcryptjs
+- Nodemailer
+- OTP Email Verification
+
+### Development Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
+
+- Git
+- GitHub
+- Visual Studio Code
 
 ## 🏗️ Project Architecture
 
-The project is divided into two main parts:
+The application follows a client-server architecture:
 
 **Frontend – Angular**
 
-Provides the user interface and allows users to interact with the platform.
+Responsible for the user interface, navigation, and communication with the backend APIs.
 
 **Backend – Node.js & Express.js**
 
-Handles API requests, authentication, business logic, and communication with the database.
+Responsible for handling requests, authentication, application logic, and API endpoints.
 
 **Database – MongoDB**
 
-Stores application data, including users, destinations, bookings, trips, and reviews.
+Responsible for storing and managing users, destinations, trips, bookings, reviews, and other application data.
 
-## 🛠️ Technologies Used
+## 📸 Screenshots
 
-| Technology | Purpose |
-|---|---|
-| Angular | Frontend development |
-| HTML & CSS | Structure and styling |
-| Bootstrap | Responsive UI |
-| JavaScript | Application logic |
-| Node.js | Backend runtime |
-| Express.js | REST API development |
-| MongoDB | Database |
-| Mongoose | Database modeling |
-| JWT | Authentication |
-| bcryptjs | Password hashing |
-| Nodemailer | Email services |
+_Add screenshots of the application here._
 
-## 🚀 Getting Started
+## 🚀 Installation & Setup
 
-Clone the repository:
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/youssefzakaria14/Travel-Planner.git
 ```
 
-Install and run the backend:
+### 2. Run the Backend
 
 ```bash
 cd Travel-Planner-Backend
@@ -95,7 +126,7 @@ npm install
 npm start
 ```
 
-Install and run the frontend:
+### 3. Run the Frontend
 
 ```bash
 cd Travel-Planner-Angular
@@ -103,16 +134,15 @@ npm install
 ng serve
 ```
 
-Open `http://localhost:4200` in your browser.
+Open your browser:
+
+`http://localhost:4200`
 
 ---
 
 <div align="center">
 
-### Developed by Youssef Zakaria
-
-[GitHub Profile](https://github.com/youssefzakaria14)
-
-**Made with ❤️**
+### ✈️ Travel Planner
+*Your next adventure starts here.*
 
 </div>
