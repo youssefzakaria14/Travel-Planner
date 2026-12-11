@@ -3,61 +3,66 @@
 
 # ✈️ Travel Planner
 
-### Explore More. Plan Better. Travel Smarter.
+### Your Journey, Your Way.
 
-Your next adventure starts here.  
-Discover destinations, organize your trips, and manage your travel plans in one place.
+A smart travel planning platform to discover destinations, organize trips, and create unforgettable experiences.
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=angular,html,css,bootstrap,js,nodejs,express,mongodb&theme=light" />
+
+<br/><br/>
+
+**Explore · Plan · Book · Travel**
 
 </div>
 
 ---
 
-## 🌍 About The Project
+## 🌍 About
 
-Travel Planner is a full-stack web application designed to make trip planning easier and more organized.
+Travel Planner is a full-stack web application that helps users discover destinations, organize their trips, manage bookings, and plan their journeys with ease.
 
-It helps users explore destinations, create itineraries, manage bookings, and enjoy a smoother travel experience.
+## ✨ Features
 
-## ✨ What You Can Do
+- 🔐 User Authentication
+- 🌎 Explore Destinations
+- 🗺️ Create and Manage Trips
+- 📅 Booking Management
+- ⭐ Reviews and Ratings
+- 💬 Chat Functionality
 
-- 🔐 Create an account and securely log in.
-- 🌎 Explore different travel destinations.
-- 🗺️ Plan and organize your trips.
-- 📅 Manage bookings and itineraries.
-- ⭐ Share reviews and experiences.
-- 💬 Chat and interact with others.
+## 🧰 Technologies
 
-## 🛠️ Built With
+| Frontend | Backend | Database |
+|---|---|---|
+| Angular | Node.js | MongoDB |
+| HTML | Express.js | Mongoose |
+| CSS | REST API | |
+| Bootstrap | JWT | |
+| JavaScript | | |
 
-**Frontend:** Angular, HTML, CSS, Bootstrap, TypeScript
+## 📸 Project Preview
 
-**Backend:** Node.js, Express.js
+<!-- Add screenshots of your application here -->
 
-**Database:** MongoDB, Mongoose
+## 🚀 Run Locally
 
-**Authentication:** JWT, bcryptjs
-
-## 📸 Preview
-
-<!-- Add your project screenshots here -->
-
-## 🚀 Getting Started
-
-### Clone the project
+**1. Clone the repository**
 
 ```bash
 git clone https://github.com/youssefzakaria14/Travel-Planner.git
 ```
 
-### Backend
+**2. Start Backend**
 
 ```bash
-cd Travel-Planner/Travel-Planner-Backend
+cd Travel-Planner-Backend
 npm install
 npm start
 ```
 
-### Frontend
+**3. Start Frontend**
 
 ```bash
 cd Travel-Planner-Angular
@@ -65,20 +70,16 @@ npm install
 ng serve
 ```
 
-Open your browser at:
-
-http://localhost:4200
-
-## 👨‍💻 Developer
-
-**Youssef Zakaria**
-
-[GitHub Profile](https://github.com/youssefzakaria14)
+Open: `http://localhost:4200`
 
 ---
 
 <div align="center">
 
-**Made with ❤️ and a passion for travel.**
+### 👨‍💻 Developed by Youssef Zakaria
+
+[GitHub](https://github.com/youssefzakaria14)
+
+*Made with ❤️ for travelers.*
 
 </div>
